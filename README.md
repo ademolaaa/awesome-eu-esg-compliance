@@ -1,3 +1,5 @@
+> **🌐 Try Free in Browser (2 Free Tries):** [**Launch Live Executive Dashboard →**](https://huggingface.co/spaces/tosinoye/bethelmind-ai-b2b-suite) | **🔑 All-Access ($29/mo):** [selar.com/98i8q790p0](https://selar.com/98i8q790p0) | **🤖 5 Free Telegram Bots:** @BethelmindEmailVerifyBot • @BethelmindSeoAuditBot • @BethelmindWebToMdBot • @BethelmindSuiteBot • @BethelmindEsgEudrBot ([Channel](https://t.me/BethelmindGrowth))
+
 # Awesome EU ESG & B2B Compliance Tools
 
 > **🔑 All-Access Cloud API Key (\/mo):** [**Get BETHELMIND_API_KEY →**](https://selar.com/98i8q790p0) | [Enterprise Suite (\) →](https://bethelmind.gumroad.com/l/szhrhy)
